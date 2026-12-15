@@ -11,14 +11,16 @@
   <meta name="apple-mobile-web-app-title" content="OpsHub QIS">
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/png" href="./icons/icon-192.png">
-  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="./css/app.css?v=1.0.0-5347681b">
+  <link rel="stylesheet" href="./css/app.css?v=1.0.0-8a2b627b">
   <script>try{var t=localStorage.getItem('opshub_tema');if(t==='gelap'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-tema','gelap');var m=JSON.parse(localStorage.getItem('opshub_merek')||'null');if(m&&/^#[0-9a-f]{6}$/i.test(m.theme_color))document.documentElement.style.setProperty('--primary',m.theme_color);}catch(e){}</script>
-  <script src="./js/config.js?v=1.0.0-5347681b"></script>
-  <script defer src="./js/app.js?v=1.0.0-5347681b"></script>
+  <script src="./js/config.js?v=1.0.0-8a2b627b"></script>
+  <script defer src="./js/app.js?v=1.0.0-8a2b627b"></script>
 </head>
 <body>
   <div id="bilahMuat" class="bilah-muat"></div>
@@ -35,6 +37,7 @@
           <input id="cariGlobal" type="search" placeholder="Cari WO, customer, item… ( / )" autocomplete="off" aria-label="Pencarian global">
           <div class="hd-hasil" id="hasilCari" hidden></div>
         </div>
+        <button class="ikon-btn hd-pasang" id="btnPasang" aria-label="Pasang aplikasi" title="Pasang aplikasi di perangkat ini" hidden></button>
         <button class="ikon-btn" id="btnNotif" aria-label="Notifikasi"><svg class="ik"><use href="#i-notifications"/></svg><span class="titik" id="notifTitik" hidden></span></button>
         <a class="ikon-btn hd-sembunyi-hp" href="#/pengumuman" aria-label="Pengumuman"><svg class="ik"><use href="#i-mail"/></svg></a>
         <button class="ikon-btn hd-sembunyi-hp" id="btnTema" aria-label="Mode gelap"></button>
