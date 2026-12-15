@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OpsHub QIS</title>
+  <meta name="description" content="OpsHub QIS — Integrated Manufacturing & Operations Portal">
+  <meta name="theme-color" content="#6200EA">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="OpsHub QIS">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="./css/app.css?v=1.0.0-484b7911">
+  <script>try{var t=localStorage.getItem('opshub_tema');if(t==='gelap'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-tema','gelap');var m=JSON.parse(localStorage.getItem('opshub_merek')||'null');if(m&&/^#[0-9a-f]{6}$/i.test(m.theme_color))document.documentElement.style.setProperty('--primary',m.theme_color);}catch(e){}</script>
+  <script src="./js/config.js?v=1.0.0-484b7911"></script>
+  <script defer src="./js/app.js?v=1.0.0-484b7911"></script>
+</head>
+<body>
+  <div id="bilahMuat" class="bilah-muat"></div>
+  <div id="kerangka" hidden>
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi"></aside>
+    <div class="utama">
+      <div class="demo-pita" id="pitaDemo" hidden><svg class="ik s"><use href="#i-science"/></svg><span>Mode demo — data contoh tersimpan di browser ini saja. Isi <b>js/config.js</b> dengan URL Apps Script untuk memakai data nyata.</span></div>
+      <div class="offline-pita" id="pitaOffline" hidden>Anda sedang offline. Data yang sudah dibuka tetap tampil; input operator disimpan di perangkat dan dikirim saat online.</div>
+      <header class="header">
+        <button class="ikon-btn menu-btn" id="btnMenu" aria-label="Menu"><svg class="ik"><use href="#i-menu"/></svg></button>
+        <nav class="hd-tab" id="hdTab" aria-label="Pintasan"></nav>
+        <div class="hd-cari">
+          <svg class="ik"><use href="#i-search"/></svg>
+          <input id="cariGlobal" type="search" placeholder="Cari WO, customer, item… ( / )" autocomplete="off" aria-label="Pencarian global">
+          <div class="hd-hasil" id="hasilCari" hidden></div>
+        </div>
+        <button class="ikon-btn" id="btnNotif" aria-label="Notifikasi"><svg class="ik"><use href="#i-notifications"/></svg><span class="titik" id="notifTitik" hidden></span></button>
+        <a class="ikon-btn hd-sembunyi-hp" href="#/pengumuman" aria-label="Pengumuman"><svg class="ik"><use href="#i-mail"/></svg></a>
+        <button class="ikon-btn hd-sembunyi-hp" id="btnTema" aria-label="Mode gelap"></button>
+        <button class="hd-avatar" id="hdAvatar" aria-label="Akun"></button>
+      </header>
+      <main class="konten" id="isi"></main>
+      <footer class="kaki"><span id="kakiKiri"></span><span id="kakiKanan"></span></footer>
+    </div>
+    <button class="fab" id="fab" aria-label="Pengaturan cepat & bantuan"><svg class="ik l"><use href="#i-settings"/></svg></button>
+  </div>
+  <div id="polos" hidden></div>
+  <div class="toast-wadah" id="toastWadah" aria-live="polite"></div>
+  <noscript><div style="padding:24px;font-family:sans-serif">OpsHub QIS memerlukan JavaScript. Aktifkan JavaScript di browser Anda.</div></noscript>
+</body>
+</html>

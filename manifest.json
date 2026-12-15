@@ -1,0 +1,22 @@
+{
+  "name": "OpsHub QIS — Integrated Manufacturing & Operations Portal",
+  "short_name": "OpsHub QIS",
+  "description": "Portal operasional manufaktur terintegrasi: order, produksi, gudang, mutu/K3, keuangan, dan SDM.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6FA",
+  "theme_color": "#6200EA",
+  "lang": "id",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Input Produksi", "url": "./index.html#/operator", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Pusat Persetujuan", "url": "./index.html#/approval", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
