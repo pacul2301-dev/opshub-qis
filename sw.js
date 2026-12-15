@@ -1,8 +1,8 @@
 /* OpsHub QIS — service worker (PWA)
  * Aset statis: cache dulu + segarkan di latar. Navigasi: jaringan dulu, cadangan cache (offline).
  * Permintaan ke Google Apps Script / Google API TIDAK PERNAH di-cache. Naikkan versi setiap rilis (otomatis oleh build). */
-var CACHE = 'opshub-qis-1.0.0-6e804254';
-var ASET = ['./', './index.html', './css/app.css?v=1.0.0-6e804254', './js/config.js?v=1.0.0-6e804254', './js/app.js?v=1.0.0-6e804254', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
+var CACHE = 'opshub-qis-1.0.0-5347681b';
+var ASET = ['./', './index.html', './css/app.css?v=1.0.0-5347681b', './js/config.js?v=1.0.0-5347681b', './js/app.js?v=1.0.0-5347681b', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASET); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) { e.waitUntil(caches.keys().then(function (k) { return Promise.all(k.filter(function (x) { return x !== CACHE; }).map(function (x) { return caches.delete(x); })); }).then(function () { return self.clients.claim(); })); });
 self.addEventListener('fetch', function (e) {
